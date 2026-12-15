@@ -1,0 +1,13 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+fl_state.json
+.dart_tool/
+.gradle/
+.cxx/
+.idea/
+build/
+local.properties
